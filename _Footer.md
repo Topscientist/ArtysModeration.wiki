@@ -1,0 +1,1 @@
+Artys Moderation Wiki - Copyright Topscientist 2022
