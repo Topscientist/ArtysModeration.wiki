@@ -1,2 +1,2 @@
 # Arty's Moderation Wiki!
-**Use this sidebar to navigate the Wiki**
+**Use the sidebar above to navigate the Wiki!**
