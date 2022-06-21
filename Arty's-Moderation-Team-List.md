@@ -2,11 +2,13 @@
 Hello There! Please find below our concurrent staffing team list for the Arty's Moderation discord bot project.
 
 ## Staff/Programmers:
-**[Topscientist](https://github.com/Topscientist):** Owner of the project and developer lead
-**[CookieScientist](https://github.com/CookieScientist):** School account of the Topscientist main account
+> **[Topscientist](https://github.com/Topscientist):** Owner of the project and developer lead 
+
+> **[CookieScientist](https://github.com/CookieScientist):** School account of the Topscientist main account
 
 ## Collaborators
 _The following collaborators list is from the [old GitHub repository for this project](https://github.com/Topscientist/ArtysModertion_OLD) but still deserve a mention_
 
-**[Natemo6348 (Nathaniel)](https://github.com/Natemo6348):** A previous collabortator on the old GitHub repo and a bot user!
-**[DraconicDragon](https://github.com/DraconicDragon):** A previous collabortator on the old GitHub repo and moderator in WSE (Which a is cool mc server)
+> **[Natemo6348 (Nathaniel)](https://github.com/Natemo6348):** A previous collabortator on the old GitHub repo and a bot user!
+
+> **[DraconicDragon](https://github.com/DraconicDragon):** A previous collabortator on the old GitHub repo and moderator in WSE (Which a is cool mc server)
