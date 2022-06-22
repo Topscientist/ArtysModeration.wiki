@@ -1,4 +1,3 @@
-# Arty's Moderation Staffing Team List
 Hello There! Please find below our concurrent staffing team list for the Arty's Moderation discord bot project.
 
 ## Staff/Programmers:
