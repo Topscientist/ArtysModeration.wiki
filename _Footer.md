@@ -1,1 +1,1 @@
-Artys Moderation Wiki - Copyright Topscientist 2022 - Repository Liscenced Under: GNU Affero General Public License v3.0
+# Artys Moderation Wiki - Copyright Topscientist 2022 - Repository Liscenced Under: GNU Affero General Public License v3.0
