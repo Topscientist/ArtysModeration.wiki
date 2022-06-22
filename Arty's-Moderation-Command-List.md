@@ -1,4 +1,3 @@
-# Arty's Moderation Command List
 Arty's Moderation Command list, see below for a complete list! This list excludes the sudo commands (Don't try to run them :])
 
 ### `@ArtysModeration`
