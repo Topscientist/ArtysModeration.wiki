@@ -12,4 +12,6 @@ This repository is liscenced under the GNU Affero General Public License v3.0 ([
 For more info see [here](https://github.com/Topscientist/ArtysModeration/blob/main/LICENSE)
 
 ## Copyright
-_This section is still under construction_
+All of the copyright to the code remains with me (Topscientist, the original owner), however I grant you excplicit permission to use and edit the code for use in your own project under the condition that you disclose the source, give credit back to the original repository and follow all of the other guidelines/rules in this repo's liscence. You can give credit back to the source repository (This repository) by implementing a command in your bot or by puttinbg it into your readmemd on your PUBLIC (Has to be open-source, remember) GitHub repository. You must also waive all rights to the copyright of the code that you have got from this repository, However you can still own any copyright to code that you have written. 
+
+If you have any questions, please open up a discussions page and just ask for help! I am happy to help you.
