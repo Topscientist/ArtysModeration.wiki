@@ -1,5 +1,6 @@
 Arty's Moderation Command list, see below for a complete list! This list excludes the sudo commands (Don't try to run them :])
 
+## Public Commands
 ### `@ArtysModeration`
 
 Mention the bot to get a simple hello message!
@@ -32,6 +33,10 @@ Sends the link to this GitHub repo!
 
 Help with the reporting users function in Arty's Moderation
 
+### `arty r [username] [reason]
+
+Report a member of the discord the discord's moderation team (Under development!)
+
 ### `arty topic`
 
 Suggests a chat topic
@@ -40,5 +45,5 @@ Suggests a chat topic
 
 The bot configuration page (Server owner only!)
 
-### Commands within arty config:
+### Sub-Commands within arty config:
 `arty cheer up true/false` _(Sets the cheer up feature to on or off)_, `arty mod true/false` _(Sets the moderation feature to on or off)_
