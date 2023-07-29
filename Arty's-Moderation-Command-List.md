@@ -33,7 +33,7 @@ Sends the link to this GitHub repo!
 
 Help with the reporting users function in Arty's Moderation
 
-### `arty r [username] [reason]
+### `arty r [username] [reason]`
 
 Report a member of the discord the discord's moderation team (Under development!)
 
