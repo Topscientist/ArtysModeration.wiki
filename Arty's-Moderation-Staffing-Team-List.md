@@ -5,7 +5,7 @@ Hello There! Please find below our concurrent staffing team list for the Arty's 
 
 > **[CookieScientist](https://github.com/CookieScientist):** Alternate account of the Topscientist main account
 
-> **[0x32](https://github.com/0x32767):** Python developer and a great person and help
+> **[0x32](https://github.com/0x32767):** Advanced python developer and a great person
 
 ## Collaborators
 _The following collaborators list is from the [old GitHub repository for this project](https://github.com/Topscientist/ArtysModertion_OLD) but still deserve a mention_
