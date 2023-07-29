@@ -12,4 +12,4 @@ _The following collaborators list is from the [old GitHub repository for this pr
 
 > **[Natemo6348 (Nathaniel)](https://github.com/Natemo6348):** A previous collabortator on the old GitHub repo and a bot user!
 
-> **[DraconicDragon](https://github.com/DraconicDragon):** A previous collabortator on the old GitHub repo and moderator in WSE (Which a is cool mc server)
+> **[DraconicDragon](https://github.com/DraconicDragon):** A previous collaborator on the old GitHub repo and was a moderator in WSE (Which was a cool Minecraft Server)
