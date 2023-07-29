@@ -3,7 +3,7 @@ Hello There! Please find below our concurrent staffing team list for the Arty's 
 ## Staff/Programmers:
 > **[Topscientist](https://github.com/Topscientist):** Owner of the project and developer lead 
 
-> **[CookieScientist](https://github.com/CookieScientist):** School account of the Topscientist main account
+> **[CookieScientist](https://github.com/CookieScientist):** Alternate account of the Topscientist main account
 
 > **[0x32](https://github.com/0x32767):** Python developer and a great person and help
 
