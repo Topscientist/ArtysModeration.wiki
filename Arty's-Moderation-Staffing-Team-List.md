@@ -1,7 +1,7 @@
 Hello There! Please find below our concurrent staffing team list for the Arty's Moderation discord bot project.
 
 ## Staff/Programmers:
-> **[Topscientist](https://github.com/Topscientist):** Owner of the project and developer lead 
+> **[Topscientist](https://github.com/Topscientist):** Owner of the project and development lead 
 
 > **[CookieScientist](https://github.com/CookieScientist):** Alternate account of the Topscientist main account
 
