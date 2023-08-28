@@ -45,5 +45,8 @@ Suggests a chat topic
 
 The bot configuration page, sets the configuration for that guild. This can only be altered by the server owner at this time.
 
-### Sub-Commands within arty config:
-`arty cheer up true/false` _(Sets the cheer up feature to on or off)_, `arty mod true/false` _(Sets the moderation feature to on or off)_
+  **Sub-Commands within arty config:**
+
+  > `arty cheer up true/false` _(Sets the cheer up feature to on or off)_
+
+  > `arty mod true/false` _(Sets the moderation feature to on or off)_
